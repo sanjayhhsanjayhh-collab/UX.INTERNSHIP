@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --brand-primary: #026ac8;
+    --brand-dark: #074885;
+    --text-primary: #0f172a;
+    --bg-primary: #f8fafc;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 font-sans antialiased min-h-screen selection:bg-brand-500 selection:text-white;
+  }
+
+  /* Accessible Text Scaling */
+  html[data-text-scale="large"] {
+    font-size: 112.5%; /* 18px base */
+  }
+
+  html[data-text-scale="xl"] {
+    font-size: 125%; /* 20px base */
+  }
+
+  /* Keyboard Focus Indicators for Accessibility (WCAG 2.1 AA) */
+  :focus-visible {
+    outline: 3px solid #026ac8;
+    outline-offset: 2px;
+  }
+}
+
+/* Low-Vision & High-Contrast Mode */
+html.high-contrast-mode,
+html.low-vision-mode {
+  --text-primary: #000000;
+  --bg-primary: #ffffff;
+}
+
+html.high-contrast-mode body,
+html.low-vision-mode body {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+html.high-contrast-mode .bg-white,
+html.low-vision-mode .bg-white {
+  background-color: #ffffff !important;
+  border-color: #000000 !important;
+}
+
+html.high-contrast-mode .bg-slate-50,
+html.high-contrast-mode .bg-slate-100,
+html.low-vision-mode .bg-slate-50,
+html.low-vision-mode .bg-slate-100 {
+  background-color: #f1f5f9 !important;
+  border: 1px solid #000000 !important;
+}
+
+html.high-contrast-mode :focus-visible,
+html.low-vision-mode :focus-visible {
+  outline: 4px solid #000000 !important;
+  outline-offset: 3px !important;
+}
+
+html.high-contrast-mode button,
+html.low-vision-mode button {
+  font-weight: 700 !important;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

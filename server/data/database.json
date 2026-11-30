@@ -1,0 +1,858 @@
+{
+  "users": [
+    {
+      "id": "usr_owner_01",
+      "fullName": "Vikramaditya Hegde",
+      "email": "owner@skillbridge.in",
+      "phone": "+91 99000 11223",
+      "passwordHash": "$2a$10$leY/WGzBovhhXAbWfpXDsuqZbxdbfc01AlEKleHfxMYaLdXf7as.m",
+      "role": "owner",
+      "createdAt": "2025-12-01T09:00:00.000Z",
+      "bio": "Sole Founder & Managing Director at SkillBridge Bengaluru. Full academic governance, faculty appointments, and master platform oversight.",
+      "organization": "SkillBridge Upskilling Academy",
+      "city": "Bengaluru (Indiranagar)",
+      "department": "Academy Governance & Executive Leadership",
+      "isSoleOwner": true
+    },
+    {
+      "id": "usr_coord_01",
+      "fullName": "Ananya Rao",
+      "email": "coordinator@skillbridge.in",
+      "phone": "+91 98450 12345",
+      "passwordHash": "$2a$10$g6LUFG2S/G3uy6CI5a9FZO2nZO828M1o4cvZYCEJspxRmfWWEJMey",
+      "role": "coordinator",
+      "createdAt": "2026-01-10T10:00:00.000Z",
+      "bio": "Lead Academic Director & Program Coordinator for Web Engineering cohorts. 12+ years building tech teams.",
+      "organization": "SkillBridge Academy Bengaluru",
+      "city": "Bengaluru (HSR Layout)",
+      "department": "Full-Stack Web & Mobile Architecture"
+    },
+    {
+      "id": "usr_coord_02",
+      "fullName": "Dr. Rohan Sen",
+      "email": "rohan.coord@skillbridge.in",
+      "phone": "+91 98451 22334",
+      "passwordHash": "$2a$10$g6LUFG2S/G3uy6CI5a9FZO2nZO828M1o4cvZYCEJspxRmfWWEJMey",
+      "role": "coordinator",
+      "createdAt": "2026-01-12T11:00:00.000Z",
+      "bio": "Program Coordinator for Big Data, GenAI, and MLOps streams. Ex-Research Staff at IISc Bangalore.",
+      "organization": "SkillBridge Academy Bengaluru",
+      "city": "Bengaluru (Koramangala)",
+      "department": "AI, Machine Learning & Data Engineering"
+    },
+    {
+      "id": "usr_coord_03",
+      "fullName": "Meera Nair",
+      "email": "meera.coord@skillbridge.in",
+      "phone": "+91 98452 33445",
+      "passwordHash": "$2a$10$g6LUFG2S/G3uy6CI5a9FZO2nZO828M1o4cvZYCEJspxRmfWWEJMey",
+      "role": "coordinator",
+      "createdAt": "2026-01-15T14:30:00.000Z",
+      "bio": "Program Coordinator for Cloud Platforms, DevOps, and Site Reliability Engineering. Certified AWS & GCP Architect.",
+      "organization": "SkillBridge Academy Bengaluru",
+      "city": "Bengaluru (Whitefield)",
+      "department": "Cloud DevOps & Systems Architecture"
+    },
+    {
+      "id": "usr_coord_04",
+      "fullName": "Arjun Deshmukh",
+      "email": "arjun.coord@skillbridge.in",
+      "phone": "+91 98453 44556",
+      "passwordHash": "$2a$10$g6LUFG2S/G3uy6CI5a9FZO2nZO828M1o4cvZYCEJspxRmfWWEJMey",
+      "role": "coordinator",
+      "createdAt": "2026-01-20T09:15:00.000Z",
+      "bio": "Program Coordinator for UX Research, Product Design, and Design Systems cohorts. Passionate about human-centric interfaces.",
+      "organization": "SkillBridge Academy Bengaluru",
+      "city": "Bengaluru (Jayanagar)",
+      "department": "UX Research & Product Design"
+    },
+    {
+      "id": "usr_student_01",
+      "fullName": "Priya Sharma",
+      "email": "learner@skillbridge.in",
+      "phone": "+91 97412 88990",
+      "passwordHash": "$2a$10$g6LUFG2S/G3uy6CI5a9FZO9ALu1DvABv9Euj02Yi1zG9ErENiIA.G",
+      "role": "student",
+      "createdAt": "2026-02-01T14:30:00.000Z",
+      "bio": "Associate UX Designer looking to upskill into Full-Stack Design Systems and Design Tokens.",
+      "organization": "FinTech Startup, Koramangala",
+      "city": "Bengaluru"
+    },
+    {
+      "id": "usr_student_02",
+      "fullName": "Rajesh Kumar",
+      "email": "rajesh.k@gmail.com",
+      "phone": "+91 91234 56789",
+      "passwordHash": "$2a$10$g6LUFG2S/G3uy6CI5a9FZO9ALu1DvABv9Euj02Yi1zG9ErENiIA.G",
+      "role": "student",
+      "createdAt": "2026-02-15T09:15:00.000Z",
+      "bio": "Backend Java Developer upskilling in Cloud Native & Kubernetes Architecture.",
+      "organization": "Tech Mahindra Bangalore",
+      "city": "Bengaluru"
+    },
+    {
+      "id": "usr_student_03",
+      "fullName": "Sneha Patel",
+      "email": "sneha.p@gmail.com",
+      "phone": "+91 98220 54321",
+      "passwordHash": "$2a$10$g6LUFG2S/G3uy6CI5a9FZO9ALu1DvABv9Euj02Yi1zG9ErENiIA.G",
+      "role": "student",
+      "createdAt": "2026-02-18T10:00:00.000Z",
+      "bio": "Senior BI Analyst upskilling to Big Data Engineering and real-time streaming architectures.",
+      "organization": "Infosys BPM, Electronic City",
+      "city": "Bengaluru"
+    },
+    {
+      "id": "usr_student_04",
+      "fullName": "Arun Varma",
+      "email": "arun.v@yahoo.com",
+      "phone": "+91 94480 98765",
+      "passwordHash": "$2a$10$g6LUFG2S/G3uy6CI5a9FZO9ALu1DvABv9Euj02Yi1zG9ErENiIA.G",
+      "role": "student",
+      "createdAt": "2026-02-20T12:00:00.000Z",
+      "bio": "Systems Administrator transitioning to Cloud Platform Engineering and Docker automation.",
+      "organization": "Wipro Technologies, Sarjapur",
+      "city": "Bengaluru"
+    },
+    {
+      "id": "usr_student_05",
+      "fullName": "Kavita Menon",
+      "email": "kavita.m@gmail.com",
+      "phone": "+91 96111 23456",
+      "passwordHash": "$2a$10$g6LUFG2S/G3uy6CI5a9FZO9ALu1DvABv9Euj02Yi1zG9ErENiIA.G",
+      "role": "student",
+      "createdAt": "2026-02-22T16:20:00.000Z",
+      "bio": "Product Operations Analyst upskilling into UX Usability Research & Product Strategy.",
+      "organization": "Swiggy, Bellandur",
+      "city": "Bengaluru"
+    },
+    {
+      "id": "usr_student_06",
+      "fullName": "Divya Sundaram",
+      "email": "divya.s@techcorp.in",
+      "phone": "+91 95350 87654",
+      "passwordHash": "$2a$10$g6LUFG2S/G3uy6CI5a9FZO9ALu1DvABv9Euj02Yi1zG9ErENiIA.G",
+      "role": "student",
+      "createdAt": "2026-02-24T18:40:00.000Z",
+      "bio": "Frontend Engineer upskilling in React Native and Cross-Platform Mobile Engineering.",
+      "organization": "Razorpay, Koramangala",
+      "city": "Bengaluru"
+    }
+  ],
+  "courses": [
+    {
+      "id": "crs_ai_fullstack",
+      "title": "Executive AI-Augmented Full-Stack Web Engineering",
+      "shortDescription": "Master modern React 19, TypeScript, Node.js microservices, and LLM agent integration for high-scale enterprise applications.",
+      "description": "Designed specifically for Bangalore's fast-moving software ecosystem, this immersive program takes you from modern web architectural fundamentals through production-grade full-stack systems. Build and deploy end-to-end cloud applications with reactive user interfaces, authenticated REST & GraphQL APIs, distributed database caching, and AI agent copilot integrations.",
+      "category": "Full Stack",
+      "level": "Intermediate",
+      "durationWeeks": 16,
+      "durationHoursTotal": 128,
+      "feeINR": 34999,
+      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "learningObjectives": [
+        "Architect robust full-stack applications with React, TypeScript, and Express/NestJS",
+        "Deploy containerized Docker environments with automated CI/CD pipelines",
+        "Integrate generative AI APIs and real-time streaming architectures into user workflows",
+        "Master state management, performance profiling, and web accessibility standards (WCAG 2.1 AA)"
+      ],
+      "skillsGained": [
+        "React.js",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL",
+        "Docker",
+        "RESTful APIs",
+        "Tailwind CSS",
+        "System Design"
+      ],
+      "syllabus": [
+        {
+          "week": 1,
+          "title": "Modern React & TypeScript Architecture",
+          "topics": [
+            "Strict TypeScript setup",
+            "Custom hooks and memory optimization",
+            "Component composition patterns"
+          ],
+          "durationHours": 8
+        },
+        {
+          "week": 2,
+          "title": "State Orchestration & Server State",
+          "topics": [
+            "TanStack Query",
+            "Optimistic UI mutations",
+            "Cache invalidation strategies"
+          ],
+          "durationHours": 8
+        },
+        {
+          "week": 3,
+          "title": "Backend Microservices with Node.js",
+          "topics": [
+            "Express REST standards",
+            "JWT authentication & RBAC",
+            "Middleware pipelines"
+          ],
+          "durationHours": 8
+        },
+        {
+          "week": 4,
+          "title": "Database Modeling & High-Volume Transactions",
+          "topics": [
+            "Relational schema design",
+            "Connection pooling",
+            "ACID transactions"
+          ],
+          "durationHours": 8
+        },
+        {
+          "week": 5,
+          "title": "Testing, Cloud Deployment & Observability",
+          "topics": [
+            "Integration testing with Vitest",
+            "Dockerizing full-stack apps",
+            "Cloud monitoring in production"
+          ],
+          "durationHours": 8
+        }
+      ],
+      "availableSeats": 12,
+      "totalSeats": 30,
+      "isPublished": true,
+      "instructorName": "Karthik Narayanan",
+      "instructorRole": "Staff Software Architect, ex-Flipkart & InMobi",
+      "instructorBio": "14+ years building high-throughput distributed systems in Bangalore tech corridor. Mentored 400+ senior engineers.",
+      "batchStartDate": "2026-12-15",
+      "createdAt": "2026-01-15T08:00:00.000Z",
+      "updatedAt": "2026-02-10T12:00:00.000Z"
+    },
+    {
+      "id": "crs_ux_product_design",
+      "title": "Product Design, Design Systems & Usability Research",
+      "shortDescription": "From heuristic evaluations and user journey mapping to Figma tokens, design systems, and rapid prototype testing.",
+      "description": "A hands-on program crafted for designers, product managers, and developers who want to create high-conversion, accessible, and delightful digital products. Grounded in research-backed UX methodologies, cognitive walkthroughs, and measurable usability metrics (SUS, time-on-task, drop-off reduction).",
+      "category": "Product & Design",
+      "level": "Beginner",
+      "durationWeeks": 12,
+      "durationHoursTotal": 96,
+      "feeINR": 28999,
+      "image": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=800&q=80",
+      "learningObjectives": [
+        "Conduct rigorous heuristic evaluations and competitor benchmark audits",
+        "Synthesize qualitative interviews and quantitative surveys into actionable personas and journey maps",
+        "Formulate How-Might-We statements and prioritize solutions using Impact vs Effort matrices",
+        "Design comprehensive Figma component libraries with variables, tokens, and auto-layout",
+        "Run 5-user usability test protocols and calculate System Usability Scale (SUS) benchmarks"
+      ],
+      "skillsGained": [
+        "UI/UX Design",
+        "Figma & Design Tokens",
+        "Heuristic Evaluation",
+        "Journey Mapping",
+        "Usability Testing",
+        "SUS Scoring",
+        "WCAG Accessibility"
+      ],
+      "syllabus": [
+        {
+          "week": 1,
+          "title": "Foundations of UX Research & Heuristic Audits",
+          "topics": [
+            "Nielsen Norman 10 Heuristics",
+            "Competitor benchmarking matrices",
+            "Cognitive walkthrough protocols"
+          ],
+          "durationHours": 8
+        },
+        {
+          "week": 2,
+          "title": "Qualitative User Research & Synthesis",
+          "topics": [
+            "Semi-structured interviews",
+            "Survey formulation",
+            "Affinity diagramming into actionable themes"
+          ],
+          "durationHours": 8
+        },
+        {
+          "week": 3,
+          "title": "Personas, Journey Maps & Problem Framing",
+          "topics": [
+            "Data-grounded personas",
+            "Current-state emotional journey maps",
+            "HMW statements & 2x2 prioritization"
+          ],
+          "durationHours": 8
+        },
+        {
+          "week": 4,
+          "title": "Information Architecture & Wireframing",
+          "topics": [
+            "Card sorting and tree testing",
+            "Low-fidelity wireframing",
+            "Drop-off reduction strategies"
+          ],
+          "durationHours": 8
+        },
+        {
+          "week": 5,
+          "title": "Design Systems & High-Fidelity UI in Figma",
+          "topics": [
+            "Typography scales & color tokens",
+            "Accessible contrast checks",
+            "Interactive components & micro-interactions"
+          ],
+          "durationHours": 8
+        },
+        {
+          "week": 6,
+          "title": "Usability Testing & Design Iteration",
+          "topics": [
+            "Moderated 5-user test sessions",
+            "Task success & error rate metrics",
+            "SUS scoring and stakeholder readouts"
+          ],
+          "durationHours": 8
+        }
+      ],
+      "availableSeats": 8,
+      "totalSeats": 25,
+      "isPublished": true,
+      "instructorName": "Divya Sundaram",
+      "instructorRole": "Head of Product Design, Bengaluru Design Guild",
+      "instructorBio": "Former Principal UX at Swiggy and Razorpay. Passionate about ethical design, accessibility, and high-impact design research.",
+      "batchStartDate": "2026-12-10",
+      "createdAt": "2026-01-18T10:00:00.000Z",
+      "updatedAt": "2026-02-12T15:30:00.000Z"
+    },
+    {
+      "id": "crs_cloud_devops",
+      "title": "Cloud DevOps & Kubernetes Platform Engineering",
+      "shortDescription": "Master AWS, Google Cloud, Terraform Infrastructure-as-Code, Kubernetes orchestration, and GitOps CI/CD.",
+      "description": "Bridge software engineering and production infrastructure. Learn to architect zero-downtime microservices deployments, automate multi-region clusters, secure container images, and implement continuous delivery pipelines tailored for cloud-scale organizations.",
+      "category": "Cloud & DevOps",
+      "level": "Advanced",
+      "durationWeeks": 14,
+      "durationHoursTotal": 112,
+      "feeINR": 38999,
+      "image": "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?auto=format&fit=crop&w=800&q=80",
+      "learningObjectives": [
+        "Provision declarative infrastructure using Terraform and CloudFormation",
+        "Manage production Kubernetes clusters with Helm, ingress controllers, and network policies",
+        "Build end-to-end GitOps pipelines with GitHub Actions and ArgoCD",
+        "Configure Prometheus, Grafana, and OpenTelemetry observability stacks"
+      ],
+      "skillsGained": [
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "AWS / GCP",
+        "ArgoCD",
+        "CI/CD Pipelines",
+        "Prometheus & Grafana"
+      ],
+      "syllabus": [
+        {
+          "week": 1,
+          "title": "Linux Kernel & Container Fundamentals",
+          "topics": [
+            "Namespaces, cgroups and rootfs",
+            "Multi-stage Docker builds",
+            "Container security scanning"
+          ],
+          "durationHours": 8
+        },
+        {
+          "week": 2,
+          "title": "Declarative Infrastructure as Code with Terraform",
+          "topics": [
+            "State locking with S3/GCS",
+            "Reusable modules",
+            "Drift detection"
+          ],
+          "durationHours": 8
+        },
+        {
+          "week": 3,
+          "title": "Kubernetes Core Architecture & Workloads",
+          "topics": [
+            "Pods, Deployments, StatefulSets",
+            "ConfigMaps and Secrets",
+            "Health probes and autoscaling (HPA)"
+          ],
+          "durationHours": 8
+        },
+        {
+          "week": 4,
+          "title": "Networking, Service Mesh & Ingress",
+          "topics": [
+            "ClusterIP, NodePort, LoadBalancer",
+            "Nginx Ingress & Cert-Manager",
+            "Istio traffic routing"
+          ],
+          "durationHours": 8
+        }
+      ],
+      "availableSeats": 5,
+      "totalSeats": 20,
+      "isPublished": true,
+      "instructorName": "Arjun Venkatesh",
+      "instructorRole": "Staff Site Reliability Engineer, Bengaluru",
+      "instructorBio": "Cloud architect who has managed 500+ microservices on multi-cloud Kubernetes clusters for international fintech platforms.",
+      "batchStartDate": "2026-12-20",
+      "createdAt": "2026-01-20T11:00:00.000Z",
+      "updatedAt": "2026-02-14T09:00:00.000Z"
+    },
+    {
+      "id": "crs_data_engineering",
+      "title": "Modern Data Engineering with Spark, dbt & BigQuery",
+      "shortDescription": "Build scalable ELT pipelines, lakehouse architectures, and streaming pipelines with Apache Spark, Airflow, and BigQuery.",
+      "description": "Transform raw enterprise event streams into analytical data lakes and dimensional data marts. Gain comprehensive hands-on practice with PySpark, dbt transformations, Apache Airflow orchestration, and cloud data warehouses.",
+      "category": "Data & AI",
+      "level": "Intermediate",
+      "durationWeeks": 16,
+      "durationHoursTotal": 120,
+      "feeINR": 36999,
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
+      "learningObjectives": [
+        "Design modern lakehouse architectures using Iceberg and Parquet formats",
+        "Write optimized PySpark batch and streaming transformations on Dataproc",
+        "Orchestrate dependency DAGs with Apache Airflow and dbt Cloud",
+        "Implement data quality contracts, schema enforcement, and lineage tracking"
+      ],
+      "skillsGained": [
+        "PySpark",
+        "dbt",
+        "BigQuery / Snowflake",
+        "Apache Airflow",
+        "Data Modeling",
+        "Kafka",
+        "SQL Optimization"
+      ],
+      "syllabus": [
+        {
+          "week": 1,
+          "title": "Analytical SQL & Dimensional Data Modeling",
+          "topics": [
+            "Kimball star schemas",
+            "Window functions and CTEs",
+            "Slowly changing dimensions (SCD II)"
+          ],
+          "durationHours": 8
+        },
+        {
+          "week": 2,
+          "title": "Distributed Data Processing with Apache Spark",
+          "topics": [
+            "Spark core architecture and DAGs",
+            "Dataframe operations and optimization",
+            "Memory tuning and partition pruning"
+          ],
+          "durationHours": 8
+        },
+        {
+          "week": 3,
+          "title": "Data Transformation Workflows with dbt",
+          "topics": [
+            "Modular models and Jinja macros",
+            "Automated testing and schema checks",
+            "Documentation and lineage generation"
+          ],
+          "durationHours": 8
+        },
+        {
+          "week": 4,
+          "title": "Orchestration & Workflow Pipelines with Airflow",
+          "topics": [
+            "DAG operators and task dependencies",
+            "Idempotency and backfilling",
+            "Alerting and retry mechanisms"
+          ],
+          "durationHours": 8
+        }
+      ],
+      "availableSeats": 15,
+      "totalSeats": 30,
+      "isPublished": true,
+      "instructorName": "Sneha Hegde",
+      "instructorRole": "Principal Data Architect, Tech Hub Bengaluru",
+      "instructorBio": "11+ years designing data pipelines moving 100TB+ daily across healthcare and mobility tech firms.",
+      "batchStartDate": "2027-01-05",
+      "createdAt": "2026-01-22T14:00:00.000Z",
+      "updatedAt": "2026-02-18T10:00:00.000Z"
+    },
+    {
+      "id": "crs_cybersecurity",
+      "title": "Enterprise Cyber Security & Threat Intelligence",
+      "shortDescription": "Defend enterprise infrastructure with hands-on threat hunting, SOC monitoring, penetration testing, and zero trust architecture.",
+      "description": "Prepare for high-demand cyber defense roles. Explore modern attack vectors, vulnerability scanning, SIEM incident investigation, network perimeter defense, and cloud security compliance protocols.",
+      "category": "Cyber Security",
+      "level": "Beginner",
+      "durationWeeks": 10,
+      "durationHoursTotal": 80,
+      "feeINR": 26999,
+      "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+      "learningObjectives": [
+        "Conduct vulnerability assessments using industry standard toolsets",
+        "Analyze network traffic logs, anomalies, and SIEM security events",
+        "Implement Zero Trust authentication, privilege management, and secret storage",
+        "Understand compliance frameworks including ISO 27001, SOC 2, and India DPDP Act"
+      ],
+      "skillsGained": [
+        "Network Security",
+        "Vulnerability Assessment",
+        "SIEM & SOC",
+        "Incident Response",
+        "Zero Trust",
+        "Linux Hardening"
+      ],
+      "syllabus": [
+        {
+          "week": 1,
+          "title": "Networking Fundamentals & Attack Vectors",
+          "topics": [
+            "TCP/IP deep-dive",
+            "Common OWASP Top 10 vulnerabilities",
+            "Reconnaissance methods"
+          ],
+          "durationHours": 8
+        },
+        {
+          "week": 2,
+          "title": "Defensive Security & Endpoint Hardening",
+          "topics": [
+            "Host-based intrusion detection",
+            "Firewall rules and traffic filtering",
+            "Patch management workflows"
+          ],
+          "durationHours": 8
+        },
+        {
+          "week": 3,
+          "title": "SIEM Operations & Incident Response",
+          "topics": [
+            "Log aggregation and correlation",
+            "Investigating alert spikes",
+            "Writing incident containment playbooks"
+          ],
+          "durationHours": 8
+        }
+      ],
+      "availableSeats": 18,
+      "totalSeats": 25,
+      "isPublished": true,
+      "instructorName": "Rohan Mehra",
+      "instructorRole": "Cyber Defense Director & Whitehat Advisor",
+      "instructorBio": "Former CERT-In research contributor with over a decade of hands-on security audit and red team experience.",
+      "batchStartDate": "2027-01-12",
+      "createdAt": "2026-01-25T16:00:00.000Z",
+      "updatedAt": "2026-02-20T11:00:00.000Z"
+    },
+    {
+      "id": "crs_mobile_react_native",
+      "title": "Cross-Platform Mobile App Development with React Native & Expo",
+      "shortDescription": "Build smooth, production-ready iOS and Android applications with React Native, TypeScript, native device APIs, and offline sync.",
+      "description": "Create fluid native mobile experiences. Covers mobile UI layout, gesture handling, SQLite offline caching, push notifications, and app store deployment readiness.",
+      "category": "Full Stack",
+      "level": "Intermediate",
+      "durationWeeks": 12,
+      "durationHoursTotal": 96,
+      "feeINR": 29999,
+      "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=80",
+      "learningObjectives": [
+        "Develop cross-platform apps using React Native and Expo Router",
+        "Integrate device hardware including camera, geolocation, biometric auth, and push notifications",
+        "Implement robust offline-first caching and synchronisation protocols",
+        "Publish and test beta distributions with EAS build and TestFlight"
+      ],
+      "skillsGained": [
+        "React Native",
+        "Expo",
+        "Mobile UI/UX",
+        "TypeScript",
+        "Offline Sync",
+        "EAS Build",
+        "Native APIs"
+      ],
+      "syllabus": [
+        {
+          "week": 1,
+          "title": "React Native Architecture & Core Components",
+          "topics": [
+            "Flexbox mobile layout",
+            "Platform-specific code",
+            "Navigation with Expo Router"
+          ],
+          "durationHours": 8
+        },
+        {
+          "week": 2,
+          "title": "Gestures, Animations & Native Modules",
+          "topics": [
+            "React Native Reanimated",
+            "Pan and pinch gestures",
+            "Native module bridging"
+          ],
+          "durationHours": 8
+        },
+        {
+          "week": 3,
+          "title": "Offline-First Storage & Network Resilience",
+          "topics": [
+            "SQLite and MMKV storage",
+            "Background sync services",
+            "Retry queues"
+          ],
+          "durationHours": 8
+        }
+      ],
+      "availableSeats": 10,
+      "totalSeats": 25,
+      "isPublished": true,
+      "instructorName": "Pooja Krishnan",
+      "instructorRole": "Lead Mobile Architect, Bengaluru App Studio",
+      "instructorBio": "Built apps with over 5M+ downloads across Google Play and iOS App Store. Specialist in 60fps mobile interfaces.",
+      "batchStartDate": "2027-01-18",
+      "createdAt": "2026-02-01T09:00:00.000Z",
+      "updatedAt": "2026-02-22T13:00:00.000Z"
+    }
+  ],
+  "enrolments": [
+    {
+      "id": "enr_882190",
+      "studentId": "usr_student_01",
+      "studentName": "Priya Sharma",
+      "studentEmail": "learner@skillbridge.in",
+      "studentPhone": "+91 97412 88990",
+      "courseId": "crs_ux_product_design",
+      "courseTitle": "Product Design, Design Systems & Usability Research",
+      "courseCategory": "Product & Design",
+      "feeINR": 28999,
+      "status": "approved",
+      "enrolledAt": "2026-02-05T11:20:00.000Z",
+      "statusUpdatedAt": "2026-02-06T10:15:00.000Z",
+      "coordinatorNotes": "Application documents and portfolio verified by Arjun Deshmukh (Design Coord). Seat confirmed for December cohort.",
+      "qualification": "Bachelor of Design (B.Des)",
+      "experienceLevel": "1-3 years",
+      "city": "Bengaluru (Koramangala)",
+      "learningObjectiveReason": "Upskill to lead product design systems and usability testing at my current organization.",
+      "paymentMode": "demo_card",
+      "paymentReference": "DEMO-TXN-BLR-49281"
+    },
+    {
+      "id": "enr_882191",
+      "studentId": "usr_student_01",
+      "studentName": "Priya Sharma",
+      "studentEmail": "learner@skillbridge.in",
+      "studentPhone": "+91 97412 88990",
+      "courseId": "crs_ai_fullstack",
+      "courseTitle": "Executive AI-Augmented Full-Stack Web Engineering",
+      "courseCategory": "Full Stack",
+      "feeINR": 34999,
+      "status": "pending",
+      "enrolledAt": "2026-02-26T14:45:00.000Z",
+      "coordinatorNotes": "Under review by Ananya Rao (Lead Web Coord). Evaluating developer pre-requisites.",
+      "qualification": "Bachelor of Design (B.Des)",
+      "experienceLevel": "1-3 years",
+      "city": "Bengaluru (Koramangala)",
+      "learningObjectiveReason": "Expand into full-stack frontend engineering to communicate seamlessly with developer teams.",
+      "paymentMode": "demo_scholarship",
+      "paymentReference": "DEMO-SCHOLAR-BLR-1092"
+    },
+    {
+      "id": "enr_882192",
+      "studentId": "usr_student_02",
+      "studentName": "Rajesh Kumar",
+      "studentEmail": "rajesh.k@gmail.com",
+      "studentPhone": "+91 91234 56789",
+      "courseId": "crs_cloud_devops",
+      "courseTitle": "Cloud DevOps & Kubernetes Platform Engineering",
+      "courseCategory": "Cloud & DevOps",
+      "feeINR": 38999,
+      "status": "approved",
+      "enrolledAt": "2026-02-18T16:00:00.000Z",
+      "statusUpdatedAt": "2026-02-19T09:30:00.000Z",
+      "coordinatorNotes": "Prerequisite background in Linux & backend programming verified by Meera Nair (Cloud Coord).",
+      "qualification": "B.Tech in Computer Science",
+      "experienceLevel": "3-5 years",
+      "city": "Bengaluru (Whitefield)",
+      "learningObjectiveReason": "Transition from legacy monolithic maintenance to cloud-native microservices orchestration.",
+      "paymentMode": "demo_upi",
+      "paymentReference": "DEMO-UPI-98218-HDFC"
+    },
+    {
+      "id": "enr_882193",
+      "studentId": "usr_student_03",
+      "studentName": "Sneha Patel",
+      "studentEmail": "sneha.p@gmail.com",
+      "studentPhone": "+91 98220 54321",
+      "courseId": "crs_data_engineering",
+      "courseTitle": "Modern Data Engineering, BigQuery & Real-Time Analytics",
+      "courseCategory": "Data Engineering",
+      "feeINR": 32999,
+      "status": "approved",
+      "enrolledAt": "2026-02-20T10:30:00.000Z",
+      "statusUpdatedAt": "2026-02-21T11:00:00.000Z",
+      "coordinatorNotes": "Data modeling background verified by Dr. Rohan Sen (Data & AI Coord). Admission approved.",
+      "qualification": "M.Sc in Statistics",
+      "experienceLevel": "3-5 years",
+      "city": "Bengaluru (Electronic City)",
+      "learningObjectiveReason": "Lead big data pipelines and distributed batch analytics for our FinTech clients.",
+      "paymentMode": "demo_card",
+      "paymentReference": "DEMO-TXN-BLR-77219"
+    },
+    {
+      "id": "enr_882194",
+      "studentId": "usr_student_04",
+      "studentName": "Arun Varma",
+      "studentEmail": "arun.v@yahoo.com",
+      "studentPhone": "+91 94480 98765",
+      "courseId": "crs_cloud_devops",
+      "courseTitle": "Cloud DevOps & Kubernetes Platform Engineering",
+      "courseCategory": "Cloud & DevOps",
+      "feeINR": 38999,
+      "status": "pending",
+      "enrolledAt": "2026-02-25T15:15:00.000Z",
+      "coordinatorNotes": "Pending document verification by Meera Nair (Cloud Coord). Linux certification copy requested.",
+      "qualification": "B.E. Information Technology",
+      "experienceLevel": "1-3 years",
+      "city": "Bengaluru (Sarjapur)",
+      "learningObjectiveReason": "Hands-on production Kubernetes deployment and CI/CD pipelines.",
+      "paymentMode": "demo_upi",
+      "paymentReference": "DEMO-UPI-44812-ICICI"
+    },
+    {
+      "id": "enr_882195",
+      "studentId": "usr_student_05",
+      "studentName": "Kavita Menon",
+      "studentEmail": "kavita.m@gmail.com",
+      "studentPhone": "+91 96111 23456",
+      "courseId": "crs_ux_product_design",
+      "courseTitle": "Product Design, Design Systems & Usability Research",
+      "courseCategory": "Product & Design",
+      "feeINR": 28999,
+      "status": "approved",
+      "enrolledAt": "2026-02-24T09:00:00.000Z",
+      "statusUpdatedAt": "2026-02-25T14:20:00.000Z",
+      "coordinatorNotes": "Design thinking assessment cleared. Approved by Arjun Deshmukh (Design Coord).",
+      "qualification": "MBA, Product Management",
+      "experienceLevel": "3-5 years",
+      "city": "Bengaluru (Bellandur)",
+      "learningObjectiveReason": "Bridge the gap between design research, prototyping, and engineering execution.",
+      "paymentMode": "demo_card",
+      "paymentReference": "DEMO-TXN-BLR-88124"
+    },
+    {
+      "id": "enr_882196",
+      "studentId": "usr_student_06",
+      "studentName": "Divya Sundaram",
+      "studentEmail": "divya.s@techcorp.in",
+      "studentPhone": "+91 95350 87654",
+      "courseId": "crs_react_native",
+      "courseTitle": "Cross-Platform Mobile App Engineering with React Native",
+      "courseCategory": "Mobile Development",
+      "feeINR": 29999,
+      "status": "pending",
+      "enrolledAt": "2026-02-27T17:00:00.000Z",
+      "coordinatorNotes": "Under evaluation by Ananya Rao (Lead Web & Mobile Coord).",
+      "qualification": "B.Tech in Computer Science",
+      "experienceLevel": "1-3 years",
+      "city": "Bengaluru (Koramangala)",
+      "learningObjectiveReason": "Build real-time enterprise mobile apps with offline caching.",
+      "paymentMode": "demo_scholarship",
+      "paymentReference": "DEMO-SCHOLAR-BLR-3301"
+    }
+  ],
+  "savedCourses": [
+    {
+      "id": "sav_1",
+      "studentId": "usr_student_01",
+      "courseId": "crs_cloud_devops",
+      "savedAt": "2026-02-10T12:00:00.000Z"
+    },
+    {
+      "id": "sav_2",
+      "studentId": "usr_student_01",
+      "courseId": "crs_data_engineering",
+      "savedAt": "2026-02-15T15:30:00.000Z"
+    },
+    {
+      "id": "sav_3",
+      "studentId": "usr_student_02",
+      "courseId": "crs_ai_fullstack",
+      "savedAt": "2026-02-20T08:45:00.000Z"
+    }
+  ],
+  "usabilityTests": [
+    {
+      "id": "test_baseline_01",
+      "participantId": "P01",
+      "participantRole": "Junior Frontend Developer",
+      "task1Status": "Completed",
+      "task1TimeSeconds": 165,
+      "task1Errors": 2,
+      "task2Status": "Completed",
+      "task2TimeSeconds": 140,
+      "task2Errors": 1,
+      "task3Status": "Assisted",
+      "task3TimeSeconds": 290,
+      "task3Errors": 3,
+      "susScores": [
+        3,
+        4,
+        2,
+        4,
+        3,
+        3,
+        2,
+        4,
+        3,
+        3
+      ],
+      "susTotal": 52.5,
+      "observations": "Got stuck looking for syllabus pricing breakup. Dropped off on step 3 wondering if payment was required.",
+      "feedback": "Course cards didn’t clearly tell me prerequisite level. Enrolment felt too long.",
+      "testPhase": "First Test (Baseline)",
+      "createdAt": "2026-02-10T10:00:00.000Z"
+    },
+    {
+      "id": "test_baseline_02",
+      "participantId": "P02",
+      "participantRole": "Quality Assurance Tester",
+      "task1Status": "Assisted",
+      "task1TimeSeconds": 210,
+      "task1Errors": 3,
+      "task2Status": "Completed",
+      "task2TimeSeconds": 155,
+      "task2Errors": 2,
+      "task3Status": "Failed",
+      "task3TimeSeconds": 340,
+      "task3Errors": 4,
+      "susScores": [
+        2,
+        4,
+        2,
+        5,
+        2,
+        4,
+        2,
+        4,
+        2,
+        4
+      ],
+      "susTotal": 47.5,
+      "observations": "Abandoned enrolment after confusion on whether seat was reserved before confirmation.",
+      "feedback": "Too many ambiguous fields. I wanted to see my application status right away without searching through emails.",
+      "testPhase": "First Test (Baseline)",
+      "createdAt": "2026-02-11T14:30:00.000Z"
+    }
+  ],
+  "settings": {
+    "academyName": "SkillBridge Upskilling Academy",
+    "coordinatorSecretKey": "BLR-OWNER-2026",
+    "isOwnerInitialized": true
+  }
+}
