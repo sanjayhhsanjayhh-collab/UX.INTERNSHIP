@@ -31,6 +31,9 @@ export const RegisterPage: React.FC<RegisterPageProps> = ({
 
   const isStudentPortal = portalMode === 'student';
   const [adminRoleTab, setAdminRoleTab] = useState<'owner' | 'coordinator'>('owner');
+  const isLocalhost = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+  const adminPortalUrl = isLocalhost ? 'http://localhost:5174/' : '/?portal=admin';
+  const studentPortalUrl = isLocalhost ? 'http://localhost:5173/' : '/';
 
   // Form Fields
   const [fullName, setFullName] = useState('');
@@ -426,24 +429,24 @@ export const RegisterPage: React.FC<RegisterPageProps> = ({
             <div className="text-[11px] text-slate-500 pt-2 border-t border-slate-50">
               Academy Staff or Founder?{' '}
               <a
-                href="http://localhost:5174/"
+                href={adminPortalUrl}
                 target="_blank"
                 rel="noreferrer"
                 className="font-bold text-purple-700 hover:underline"
               >
-                Staff Portal (Port 5174) ↗
+                Staff Portal ↗
               </a>
             </div>
           ) : (
             <div className="text-[11px] text-slate-500 pt-2 border-t border-slate-50">
               Looking for Student Courses?{' '}
               <a
-                href="http://localhost:5173/"
+                href={studentPortalUrl}
                 target="_blank"
                 rel="noreferrer"
                 className="font-bold text-brand-600 hover:underline"
               >
-                Student Portal (Port 5173) ↗
+                Student Portal ↗
               </a>
             </div>
           )}

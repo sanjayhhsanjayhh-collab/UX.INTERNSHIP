@@ -30,6 +30,9 @@ export const LoginPage: React.FC<LoginPageProps> = ({
 
   const isStudentPortal = portalMode === 'student';
   const initialRole = isStudentPortal ? 'student' : defaultRole || 'coordinator';
+  const isLocalhost = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+  const adminPortalUrl = isLocalhost ? 'http://localhost:5174/' : '/?portal=admin';
+  const studentPortalUrl = isLocalhost ? 'http://localhost:5173/' : '/';
 
   const [activeRoleTab, setActiveRoleTab] = useState<'student' | 'coordinator' | 'owner'>(initialRole);
   const [email, setEmail] = useState('');
@@ -262,12 +265,12 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                 Are you a Course Coordinator or Academy Owner?
               </p>
               <a
-                href="http://localhost:5174/"
+                href={adminPortalUrl}
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-1 text-[11px] font-bold text-purple-700 hover:text-purple-900 mt-0.5"
               >
-                <span>Go to Owner & Coordinator Portal (Port 5174) ↗</span>
+                <span>Go to Owner & Coordinator Portal ↗</span>
               </a>
             </div>
           </div>
@@ -304,12 +307,12 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                 Looking for student courses or your learner dashboard?
               </p>
               <a
-                href="http://localhost:5173/"
+                href={studentPortalUrl}
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-1 text-[11px] font-bold text-brand-700 hover:text-brand-900 mt-0.5"
               >
-                <span>Go to Student Portal (Port 5173) ↗</span>
+                <span>Go to Student Portal ↗</span>
               </a>
             </div>
           </div>

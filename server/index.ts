@@ -1145,9 +1145,13 @@ app.post('/api/owner/clean-slate', authenticateToken, requireRole('owner'), (req
   });
 });
 
-// Start Server
-app.listen(PORT, () => {
-  console.log(`[SkillBridge Server] Running on http://localhost:${PORT}`);
-  console.log(`[Database] Persistent JSON initialized at server/data/database.json`);
-  console.log(`[Firebase Adapter] Status: ${isFirebaseConfigured() ? 'Connected' : 'Local Persistent Emulation Ready'}`);
-});
+// Start Server (only listen directly outside serverless environments)
+if (!process.env.VERCEL && !process.env.AWS_LAMBDA_FUNCTION_NAME) {
+  app.listen(PORT, () => {
+    console.log(`[SkillBridge Server] Running on http://localhost:${PORT}`);
+    console.log(`[Database] Persistent JSON initialized at server/data/database.json`);
+    console.log(`[Firebase Adapter] Status: ${isFirebaseConfigured() ? 'Connected' : 'Local Persistent Emulation Ready'}`);
+  });
+}
+
+export default app;

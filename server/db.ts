@@ -1,4 +1,5 @@
 import fs from 'fs';
+import os from 'os';
 import path from 'path';
 import { Course, Enrolment, PlatformSettings, SavedCourse, UsabilityTestSession, User } from './types';
 import { defaultCourses, defaultEnrolments, defaultSavedCourseIds, defaultUsers } from './data/seedData';
@@ -19,11 +20,19 @@ const defaultSettings: PlatformSettings = {
 };
 
 const DATA_DIR = path.resolve(process.cwd(), 'server', 'data');
-const DB_FILE = path.join(DATA_DIR, 'database.json');
+const SEED_DB_FILE = path.join(DATA_DIR, 'database.json');
+const IS_SERVERLESS = Boolean(process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME);
+const DB_FILE = IS_SERVERLESS ? path.join(os.tmpdir(), 'skillbridge-database.json') : SEED_DB_FILE;
 
-// Ensure data directory exists
-if (!fs.existsSync(DATA_DIR)) {
-  fs.mkdirSync(DATA_DIR, { recursive: true });
+// Ensure writable data directory exists in local/server environments
+if (!IS_SERVERLESS) {
+  try {
+    if (!fs.existsSync(DATA_DIR)) {
+      fs.mkdirSync(DATA_DIR, { recursive: true });
+    }
+  } catch (err) {
+    console.warn('Could not create data directory:', err);
+  }
 }
 
 class Database {
@@ -34,9 +43,15 @@ class Database {
   }
 
   private loadData(): DatabaseSchema {
+    const sourceFile = fs.existsSync(DB_FILE)
+      ? DB_FILE
+      : fs.existsSync(SEED_DB_FILE)
+      ? SEED_DB_FILE
+      : null;
+
     try {
-      if (fs.existsSync(DB_FILE)) {
-        const fileContent = fs.readFileSync(DB_FILE, 'utf-8');
+      if (sourceFile) {
+        const fileContent = fs.readFileSync(sourceFile, 'utf-8');
         const parsed = JSON.parse(fileContent);
         return {
           users: parsed.users || defaultUsers,
@@ -116,9 +131,9 @@ class Database {
   }
 
   private saveData(dataToSave: DatabaseSchema) {
+    this.data = dataToSave;
     try {
       fs.writeFileSync(DB_FILE, JSON.stringify(dataToSave, null, 2), 'utf-8');
-      this.data = dataToSave;
     } catch (err) {
       console.error('Error writing to database.json:', err);
     }

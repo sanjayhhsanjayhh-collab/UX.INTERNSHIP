@@ -25,12 +25,13 @@ import { OwnerPortalPage } from './pages/OwnerPortalPage';
 export const AppContent: React.FC = () => {
   const { user } = useAuth();
 
-  // Detect Portal Mode based on port (5174 = Admin/Owner, 5173 = Student) or query param
+  // Detect Portal Mode based on port (5174 = Admin/Owner, 5173 = Student), env var, or query param
   const isPortAdmin = window.location.port === '5174';
+  const isEnvAdmin = import.meta.env.VITE_PORTAL_MODE === 'admin';
   const urlParams = new URLSearchParams(window.location.search);
   const portalQuery = urlParams.get('portal');
   const [portalMode, setPortalMode] = useState<'student' | 'admin'>(() => {
-    if (portalQuery === 'admin' || isPortAdmin) return 'admin';
+    if (portalQuery === 'admin' || isPortAdmin || isEnvAdmin) return 'admin';
     return 'student';
   });
 
